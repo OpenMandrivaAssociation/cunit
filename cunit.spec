@@ -69,7 +69,7 @@ This package contains development files for %{name}.
 
 %prep
 %setup -q -n %{Name}-%{bad_version}
-%patch0 -p 0
+%patch 0 -p 0
 chmod 644 AUTHORS NEWS ChangeLog README TODO
 
 %build
